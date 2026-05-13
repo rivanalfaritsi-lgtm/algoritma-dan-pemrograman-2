@@ -1,0 +1,7 @@
+resources/views/
+├── layouts/
+│   └── app.blade.php
+└── tasks/
+    ├── index.blade.php
+    ├── create.blade.php
+    └── edit.blade.php
